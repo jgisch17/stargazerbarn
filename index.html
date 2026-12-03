@@ -577,9 +577,9 @@
             <div>
                 <label>Date Period:</label>
                 <div class="date-range-group">
-                    <input type="date" id="startDate" min="2025-11-01" value="2026-10-01">
+                    <input type="date" id="startDate" min="2025-11-01" value="2026-11-01">
                     <span style="color: rgba(255,255,255,0.8);">to</span>
-                    <input type="date" id="endDate" min="2025-11-01" value="2026-10-31">
+                    <input type="date" id="endDate" min="2025-11-01" value="2026-11-30">
                 </div>
             </div>
         </div>
@@ -790,6 +790,10 @@
                             <input type="checkbox" value="Orchids" onchange="handleGroupSelection('perf', this)">
                             <label>Orchids</label>
                         </div>
+                        <div class="multi-select-option">
+                            <input type="checkbox" value="Wreaths" onchange="handleGroupSelection('perf', this)">
+                            <label>Wreaths</label>
+                        </div>
                     </div>
                 </div>
                 <label style="margin-left: 15px;">View:</label>
@@ -849,6 +853,10 @@
                             <input type="checkbox" value="Orchids" onchange="handleGroupSelection('campaign', this)">
                             <label>Orchids</label>
                         </div>
+                        <div class="multi-select-option">
+                            <input type="checkbox" value="Wreaths" onchange="handleGroupSelection('campaign', this)">
+                            <label>Wreaths</label>
+                        </div>
                     </div>
                 </div>
                 <label style="margin-left: 15px;">Aggregation:</label>
@@ -903,6 +911,10 @@
                         <div class="multi-select-option">
                             <input type="checkbox" value="Orchids" onchange="handleGroupSelection('sku', this)">
                             <label>Orchids</label>
+                        </div>
+                        <div class="multi-select-option">
+                            <input type="checkbox" value="Wreaths" onchange="handleGroupSelection('sku', this)">
+                            <label>Wreaths</label>
                         </div>
                     </div>
                 </div>
@@ -959,6 +971,10 @@
                         <div class="multi-select-option">
                             <input type="checkbox" value="Orchids" onchange="handleGroupSelection('term', this)">
                             <label>Orchids</label>
+                        </div>
+                        <div class="multi-select-option">
+                            <input type="checkbox" value="Wreaths" onchange="handleGroupSelection('term', this)">
+                            <label>Wreaths</label>
                         </div>
                     </div>
                 </div>
@@ -1310,6 +1326,10 @@
                         <div class="multi-select-option">
                             <input type="checkbox" value="Orchids" onchange="handleGroupSelection('cac', this)">
                             <label>Orchids</label>
+                        </div>
+                        <div class="multi-select-option">
+                            <input type="checkbox" value="Wreaths" onchange="handleGroupSelection('cac', this)">
+                            <label>Wreaths</label>
                         </div>
                     </div>
                 </div>
@@ -2008,7 +2028,8 @@
                 'Roses':      { bg: 'rgba(239,68,68,0.6)',   border: '#dc2626' },
                 'Lilies':     { bg: 'rgba(255,107,44,0.6)',  border: '#0D1B2A' },
                 'Tulips':     { bg: 'rgba(34,197,94,0.6)',   border: '#16a34a' },
-                'Orchids':    { bg: 'rgba(147,51,234,0.6)',  border: '#7e22ce' }
+                'Orchids':    { bg: 'rgba(147,51,234,0.6)',  border: '#7e22ce' },
+                'Wreaths':    { bg: 'rgba(13,148,136,0.6)',  border: '#0f766e' }
             };
             const fallbackColors = [
                 { bg: 'rgba(249,115,22,0.6)',  border: '#ea580c' },
